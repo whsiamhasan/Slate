@@ -1,4 +1,4 @@
-![Slate](docs/assets/slate_banner.svg)
+![Slate](docs/assets/slate_banner.png)
 
 # Slate for Windows
 
