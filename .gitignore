@@ -1,0 +1,19 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+webview2/
+out/
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+
+# Local agent notes, logs & OS files
+AGENTS.md
+GEMINI.md
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
